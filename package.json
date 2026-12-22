@@ -12,8 +12,19 @@
     "type": "git",
     "url": "git+https://github.com/Ethaniko/Reuseable-auth.git"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "authentication",
+    "auth",
+    "express",
+    "nodejs",
+    "jwt",
+    "mysql",
+    "bcrypt"
+  ],
+  "engines": {
+    "node": ">=20.12.0"
+  },
+  "author": "Ethaniko",
   "license": "ISC",
   "type": "module",
   "bugs": {
